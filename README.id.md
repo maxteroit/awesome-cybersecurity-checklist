@@ -2,6 +2,12 @@
 
 Bahasa: [English](README.md) | **Bahasa Indonesia**
 
+## Daftar Isi
+
+- [Checklist Dari Sisi Kode](#a-checklist-dari-sisi-kode)
+- [Checklist Infrastruktur / DevOps](#b-checklist-infrastruktur--devops)
+- [Referensi](#referensi)
+
 ## A. Checklist Dari Sisi Kode
 
 ### 1. Authentication & Access

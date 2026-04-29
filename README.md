@@ -2,6 +2,12 @@
 
 Language: **English** | [Bahasa Indonesia](README.id.md)
 
+## Table of Contents
+
+- [Code Checklist](#a-code-checklist)
+- [Infrastructure / DevOps Checklist](#b-infrastructure--devops-checklist)
+- [References](#references)
+
 ## A. Code Checklist
 
 ### 1. Authentication & Access
